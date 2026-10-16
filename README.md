@@ -22,3 +22,9 @@ I've spent 16 years in IT, with plenty of ideas and no way to code them myself. 
 I also build websites, business apps and integrations through Pexelo.
 
 [Explore my portfolio](https://web.pexelo.com/portfolio) for more projects and client work.
+
+## Support my work
+
+My open-source apps are free. If one of them saves you time, you can [buy me a coffee](https://buymeacoffee.com/pexelo).
+
+[![Buy me a coffee](https://img.shields.io/badge/buy%20me%20a%20coffee-pexelo-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/pexelo)
