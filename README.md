@@ -10,7 +10,7 @@ I've spent 16 years in IT, with plenty of ideas and no way to code them myself. 
 
 - **[VibeRes](https://github.com/m-moravcik/VibeRes)** - A modern macOS menu bar resolution switcher. Built as a spiritual successor to EasyRes.
 - **[Eject Guard](https://github.com/m-moravcik/eject-guard)** - A macOS menu bar utility that ejects external disks before meetings, so you can disconnect without unplugging a mounted drive.
-
+- **[ClipShot](https://github.com/m-moravcik/ClipShot)** - A macOS menu bar utility that copies every screenshot to the clipboard and keeps the file, with a preview and optional cleanup of old screenshots.
 - **[Video to Audio for Raycast](https://github.com/m-moravcik/raycast-video-to-audio)** - Extract video audio as M4A or MP3 directly from Raycast, using local ffmpeg.
 
 ## What I'm improving
