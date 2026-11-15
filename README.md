@@ -21,7 +21,7 @@ I've spent 16 years in IT, with plenty of ideas and no way to code them myself. 
 
 I also build websites, business apps and integrations through Pexelo.
 
-[Explore my portfolio](https://web.pexelo.com/portfolio) for more projects and client work.
+[Explore my portfolio](https://build.pexelo.com/portfolio) for more projects and client work.
 
 ## Support my work
 
