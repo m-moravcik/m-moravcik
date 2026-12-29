@@ -23,6 +23,8 @@ I also build websites, business apps and integrations through Pexelo.
 
 [Explore my portfolio](https://build.pexelo.com/portfolio) for more projects and client work.
 
+You can also find me on [LinkedIn](https://www.linkedin.com/in/michalmoravcik/).
+
 ## Support my work
 
 My open-source apps are free. If one of them saves you time, you can [buy me a coffee](https://buymeacoffee.com/pexelo).
